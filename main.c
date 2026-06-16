@@ -21,7 +21,6 @@ int main() {
 
     printf("Escolha a atividade para executar (1 a 5): ");
     scanf("%d", &opcao);
-    printf("\n--- Executando Atividade %d ---\n", opcao);
 
     switch (opcao) {
         case 1: {
@@ -67,7 +66,7 @@ int main() {
                 scanf("%f", &(estoque + i)->preco);
             }
 
-            printf("\n--- Produtos Cadastrados ---\n");
+            printf("\nProdutos Cadastrados! :D\n");
             imprimir_produtos(estoque, qtd);
 
             free(estoque);
